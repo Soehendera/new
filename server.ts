@@ -465,7 +465,7 @@ async function startServer() {
     const distDir = path.resolve(__dirname, 'dist');
     app.use(express.static(distDir));
     app.use((req, res, next) => {
-      if (req.path.startsWith('/api/')) return next();
+      if (req.path.startsWith('/api/') || req.path.startsWith('/iclock/')) return next();
       res.sendFile(path.join(distDir, 'index.html'));
     });
   }
