@@ -1,0 +1,6 @@
+{
+  "name": "HRIS & Payroll Pro",
+  "description": "Sistem HRIS, absensi fingerprint X105, uang makan otomatis, penggajian, laporan bank, dan portal karyawan PT Arva Jaya Perkasa.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

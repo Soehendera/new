@@ -1,0 +1,226 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, -apple-system, sans-serif;
+  --font-mono: var(--font-sans);
+}
+
+:root,
+html[data-font="inter"] {
+  --font-sans: "Inter", ui-sans-serif, system-ui, -apple-system, sans-serif;
+}
+
+html[data-font="jakarta"] {
+  --font-sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, -apple-system, sans-serif;
+}
+
+html[data-font="ibm"] {
+  --font-sans: "IBM Plex Sans", ui-sans-serif, system-ui, -apple-system, sans-serif;
+}
+
+html[data-font="dm"] {
+  --font-sans: "DM Sans", ui-sans-serif, system-ui, -apple-system, sans-serif;
+}
+
+html[data-font="manrope"] {
+  --font-sans: "Manrope", ui-sans-serif, system-ui, -apple-system, sans-serif;
+}
+
+/* Refined Corporate Executive Color Themes (60-30-10 calm contrast) */
+:root,
+html[data-theme="teal"] {
+  --brand-dark: #0F2326;
+  --brand-dark-border: #1D3B40;
+  --surface-canvas: #F4F7F7;
+  --chart-1: #0F766E;
+  --chart-2: #4FA39B;
+  --chart-3: #64748B;
+  --chart-4: #C9933B;
+  --status-warn: #C9933B;
+  --status-danger: #C24155;
+  --color-teal-50: #F0F8F7;
+  --color-teal-100: #DAEEEC;
+  --color-teal-200: #B5DDD9;
+  --color-teal-300: #82C4BE;
+  --color-teal-400: #4FA39B;
+  --color-teal-500: #24857C;
+  --color-teal-600: #137068;
+  --color-teal-700: #0F5C56;
+  --color-teal-800: #0D4A45;
+  --color-teal-900: #0C3C39;
+  --color-teal-950: #072624;
+}
+
+html[data-theme="blue"] {
+  --brand-dark: #0E1C33;
+  --brand-dark-border: #1E3459;
+  --surface-canvas: #F4F6FA;
+  --chart-1: #1E437D;
+  --chart-2: #6590CE;
+  --chart-3: #64748B;
+  --chart-4: #C9933B;
+  --status-warn: #C9933B;
+  --status-danger: #C24155;
+  --color-teal-50: #F2F6FC;
+  --color-teal-100: #E3ECF8;
+  --color-teal-200: #C6D8F0;
+  --color-teal-300: #9BB9E3;
+  --color-teal-400: #6590CE;
+  --color-teal-500: #3D6EB4;
+  --color-teal-600: #285598;
+  --color-teal-700: #1E437D;
+  --color-teal-800: #183666;
+  --color-teal-900: #152D54;
+  --color-teal-950: #0F1F3B;
+}
+
+html[data-theme="emerald"] {
+  --brand-dark: #0B2018;
+  --brand-dark-border: #173A2C;
+  --surface-canvas: #F4F7F5;
+  --chart-1: #125E3F;
+  --chart-2: #56AF84;
+  --chart-3: #64748B;
+  --chart-4: #C9933B;
+  --status-warn: #C9933B;
+  --status-danger: #C24155;
+  --color-teal-50: #F1F9F5;
+  --color-teal-100: #DFF2E8;
+  --color-teal-200: #BFE4D1;
+  --color-teal-300: #8ECEAE;
+  --color-teal-400: #56AF84;
+  --color-teal-500: #2E8E64;
+  --color-teal-600: #1A754F;
+  --color-teal-700: #125E3F;
+  --color-teal-800: #0E4B33;
+  --color-teal-900: #0B3C29;
+  --color-teal-950: #062418;
+}
+
+html[data-theme="indigo"] {
+  --brand-dark: #151833;
+  --brand-dark-border: #272C57;
+  --surface-canvas: #F5F5FA;
+  --chart-1: #373E83;
+  --chart-2: #818ACE;
+  --chart-3: #64748B;
+  --chart-4: #C9933B;
+  --status-warn: #C9933B;
+  --status-danger: #C24155;
+  --color-teal-50: #F4F5FC;
+  --color-teal-100: #E7E9F7;
+  --color-teal-200: #CFD3EF;
+  --color-teal-300: #ACB3E2;
+  --color-teal-400: #818ACE;
+  --color-teal-500: #5B65B8;
+  --color-teal-600: #464E9E;
+  --color-teal-700: #373E83;
+  --color-teal-800: #2D336B;
+  --color-teal-900: #262B58;
+  --color-teal-950: #171A38;
+}
+
+html[data-theme="purple"] {
+  --brand-dark: #1D132B;
+  --brand-dark-border: #36244F;
+  --surface-canvas: #F7F5F9;
+  --chart-1: #5C3B80;
+  --chart-2: #A481CA;
+  --chart-3: #64748B;
+  --chart-4: #C9933B;
+  --status-warn: #C9933B;
+  --status-danger: #C24155;
+  --color-teal-50: #F7F4FB;
+  --color-teal-100: #EFE8F6;
+  --color-teal-200: #DED1ED;
+  --color-teal-300: #C5ADDF;
+  --color-teal-400: #A481CA;
+  --color-teal-500: #865FB2;
+  --color-teal-600: #6F4999;
+  --color-teal-700: #5C3B80;
+  --color-teal-800: #4B3068;
+  --color-teal-900: #3E2856;
+  --color-teal-950: #261736;
+}
+
+html[data-theme="maroon"] {
+  --brand-dark: #250F15;
+  --brand-dark-border: #441E28;
+  --surface-canvas: #F9F5F6;
+  --chart-1: #722634;
+  --chart-2: #BF737F;
+  --chart-3: #64748B;
+  --chart-4: #C9933B;
+  --status-warn: #C9933B;
+  --status-danger: #B43746;
+  --color-teal-50: #FBF4F5;
+  --color-teal-100: #F5E5E7;
+  --color-teal-200: #EBCBD0;
+  --color-teal-300: #D9A4AC;
+  --color-teal-400: #BF737F;
+  --color-teal-500: #A24D5B;
+  --color-teal-600: #893443;
+  --color-teal-700: #722634;
+  --color-teal-800: #5E1F2B;
+  --color-teal-900: #4D1A24;
+  --color-teal-950: #2F0E15;
+}
+
+html[data-theme] .bg-\[\#0B1220\] {
+  background-color: var(--brand-dark) !important;
+}
+
+html[data-theme] .border-\[\#0B1220\] {
+  border-color: var(--brand-dark) !important;
+}
+
+html[data-theme] .text-\[\#0B1220\] {
+  color: var(--brand-dark) !important;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+    -webkit-tap-highlight-color: transparent;
+    overscroll-behavior-y: none;
+  }
+
+  .tabular-nums,
+  .font-mono {
+    font-family: var(--font-sans);
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+@media print {
+  @page {
+    size: A4 portrait;
+    margin: 12mm;
+  }
+
+  body {
+    background: #ffffff !important;
+    color: #0f172a !important;
+  }
+
+  .no-print {
+    display: none !important;
+  }
+
+  .print-only {
+    display: block !important;
+  }
+
+  .print-area {
+    position: static !important;
+    inset: auto !important;
+    width: 100% !important;
+    max-width: none !important;
+    box-shadow: none !important;
+    border: none !important;
+    padding: 0 !important;
+    margin: 0 !important;
+    background: #ffffff !important;
+  }
+}
